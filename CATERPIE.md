@@ -5,7 +5,7 @@ CATERPIE
 
 * Referans Uygulama: https://www.trendyol.com/
 
-* Uygulama Adresi: https://main.d1lys002nlk3at.amplifyapp.com
+* Uygulama Adresi: https://main.d3c25smeh905xz.amplifyapp.comhttps://main.d3c25smeh905xz.amplifyapp.com
 * Uygulama Videosu: https://www.youtube.com/watch?v=FbosNQw4PJg
 
 * Grup Adı: Pikapika
