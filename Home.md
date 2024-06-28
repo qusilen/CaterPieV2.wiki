@@ -13,12 +13,12 @@ Grup Adı: Pikapika
 
 Proje Ekibi: Erhan Ece, Abdullah Deniz Tonka, Saadet Gökbulut, Dilek Gül, Esra Özkutlu
 
-Proje Planı
-Gereksinim Analizi
-Durum Diyagramı
-Durum Senaryoları
-Veri Tabanı Diyagramı
-Front-End
-Back-End
-Test
-Dokümantasyon
+1. [Proje Planı](https://github.com/qusilen/CaterPieV2/wiki/1.Proje-Planı)
+2. [Gereksinim Analizi](https://github.com/qusilen/CaterPieV2/wiki/2.Gereksinim-Analizi)
+3. [Durum Diyagramı](https://github.com/qusilen/CaterPieV2/wiki/3.-Durum-Diyagramı)
+4. [Durum Senaryoları](https://github.com/qusilen/CaterPieV2/wiki/4.Durum-Senaryoları)
+5. [Veri Tabanı Diyagramı](https://github.com/qusilen/CaterPieV2/wiki/5.-Veritabanı-Diyagramı)
+6. [Front-End](https://github.com/qusilen/CaterPieV2/wiki/Front‐End.md)
+7. [https://github.com/qusilen/CaterPieV2/wiki/Back‐End.md](Back-End)
+8. Test
+9. [Dokümantasyon](https://github.com/qusilen/CaterPieV2/wiki/Geliştirici-ve-Kullanıcı-Dokümantasyonları)
