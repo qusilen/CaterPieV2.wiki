@@ -1,4 +1,4 @@
-REST API: Kullanıldı
+React Çatısı Kullanıldı 
 ---------
 
 Dilek Gül
@@ -68,7 +68,7 @@ Erhan Ece
 
 25-Ürün Detay Sayfası
 
-26-Canlı Yardım
+26-Yardım ve Destek
 
 27-İade ve Değişim
 
