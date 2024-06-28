@@ -1,16 +1,16 @@
 CATERPIE
-Proje Tanımı: Caterpie isimli sitemiz online bir ticaret ve alışveriş sitesidir. Geniş ürün yelpazesine sahip, kullanıcı dostu arayüzü, hızlı teslimat seçenekleri ve kolay ödeme imkanları ile siz kullanıcılarımıza iyi bir alışveriş imkanı sunuyoruz. Müşterilerimiz aradıkları ürünleri rahatça bulurken aynı zamanda satın alma süreçlerinde de sorunsuz geçmesini hedefliyoruz. Müşterilerimiz bizim için her şeyden önce gelir. Caterpie ticaret ve alışveriş sitemize hoş geldiniz.
+* Proje Tanımı: Caterpie isimli sitemiz online bir ticaret ve alışveriş sitesidir. Geniş ürün yelpazesine sahip, kullanıcı dostu arayüzü, hızlı teslimat seçenekleri ve kolay ödeme imkanları ile siz kullanıcılarımıza iyi bir alışveriş imkanı sunuyoruz. Müşterilerimiz aradıkları ürünleri rahatça bulurken aynı zamanda satın alma süreçlerinde de sorunsuz geçmesini hedefliyoruz. Müşterilerimiz bizim için her şeyden önce gelir. Caterpie ticaret ve alışveriş sitemize hoş geldiniz.
 
-Proje Kategorisi: Caterpie bir ticaret ve alışveriş sitesidir.
+* Proje Kategorisi: Caterpie bir ticaret ve alışveriş sitesidir.
 
-Referans Uygulama: https://www.trendyol.com/
+* Referans Uygulama: https://www.trendyol.com/
 
-Uygulama Adresi: https://main.d1lys002nlk3at.amplifyapp.com
-Uygulama Videosu: https://www.youtube.com/watch?v=FbosNQw4PJg
+* Uygulama Adresi: https://main.d1lys002nlk3at.amplifyapp.com
+* Uygulama Videosu: https://www.youtube.com/watch?v=FbosNQw4PJg
 
-Grup Adı: Pikapika
+* Grup Adı: Pikapika
 
-Proje Ekibi: Erhan Ece, Abdullah Deniz Tonka, Saadet Gökbulut, Dilek Gül, Esra Özkutlu
+* Proje Ekibi: Erhan Ece, Abdullah Deniz Tonka, Saadet Gökbulut, Dilek Gül, Esra Özkutlu
 
 1.	Proje Planı
 2.	Gereksinim Analizi
